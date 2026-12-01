@@ -3,7 +3,7 @@ FamilySide, stato dei lavori. Aggiornato 1 dicembre 2026. Sui negozi: 1.1.53 su 
 
 NOVITÀ, DALLA PIÙ RECENTE
 1 dicembre
-- Gli eventi su più date sono pronti. Dal pannello li crei già da ieri, e le famiglie li trovano anche con l'app di oggi. La 1.1.54 è nella versione di prova: su Android nella Beta, su iPhone appena Apple la approva. Su Android è già sul Play Store per tutti. Lì la card mostra il periodo, la scheda ha la sezione "Quando", le attività li creano anche dall'app e nel modulo dell'evento gli errori compaiono sotto i campi da completare. Resta da scegliere la parola per le date escluse. (voce 212) [Giacomo]
+- Gli eventi su più date sono pronti. Dal pannello li crei già da ieri, e le famiglie li trovano anche con l'app di oggi. La 1.1.54 è nella versione di prova: su Android nella Beta, su iPhone appena Apple la approva. Su Android è già sul Play Store per tutti, su iPhone è in revisione anche per l'App Store. Lì la card mostra il periodo, la scheda ha la sezione "Quando", le attività li creano anche dall'app e nel modulo dell'evento gli errori compaiono sotto i campi da completare. Resta da scegliere la parola per le date escluse. (voce 212) [Giacomo]
 
 30 novembre
 - Ho cominciato gli eventi su più date, partendo dal pannello. Nella voce trovi come appariranno nell'app e una scelta per te: la parola per i giorni esclusi. (voce 212) [Giacomo]
@@ -446,7 +446,7 @@ IN ARRIVO
 Le voci che faccio adesso. Quelle dell'app escono a gruppi, una versione per gruppo, e restano qui finché non arriva in Beta la versione dopo; quelle del pannello e del server escono una per una, appena pronte.
 
 L'app, versione per versione
-- Versione 1.1.54: Su Google Play dal 1 dicembre, in attesa di Apple. voce 212
+- Versione 1.1.54: Su Google Play dal 1 dicembre, in attesa di Apple; in revisione su App Store dal 1 dicembre. voce 212
 - Poi, nelle versioni successive: voce 404, voce 366, voce 41, voce 396, voce 365, voce 382, voce 313, voce 405, voce 383, voce 124, voce 379, voce 380
 
 Pannello e server, senza aggiornare l'app
@@ -455,7 +455,7 @@ Pannello e server, senza aggiornare l'app
 L'APP SUI DUE NEGOZI
 Dove si trova ogni versione dell'app: la prova interna, la Beta per chi ha il link, e la versione che scaricano tutti, con sotto quella che Apple o Google stanno esaminando. Dal 2 novembre gli aggiornamenti escono da soli appena il negozio li approva.
 
-App Store: Prova interna [x] (1.1.54, dal 1 dicembre) -> Beta [x] (1.1.53, dal 18 novembre) (in revisione: 1.1.54, dal 1 dicembre) https://testflight.apple.com/join/TCArPDTS -> Sullo store [x] (1.1.53, dal 18 novembre)
+App Store: Prova interna [x] (1.1.54, dal 1 dicembre) -> Beta [x] (1.1.53, dal 18 novembre) (in revisione: 1.1.54, dal 1 dicembre) https://testflight.apple.com/join/TCArPDTS -> Sullo store [x] (1.1.53, dal 18 novembre) (in revisione: 1.1.54, dal 1 dicembre)
 Google Play: Prova interna [x] (1.1.54, dal 1 dicembre) https://play.google.com/apps/internaltest/4701708261354884420 -> Beta [x] (1.1.54, dal 1 dicembre) https://play.google.com/apps/testing/com.fs.familyside -> Sullo store [x] (1.1.54, dal 1 dicembre)
 
 IMMAGINE E INGRESSO
