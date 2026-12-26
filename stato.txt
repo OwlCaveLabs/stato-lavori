@@ -1,7 +1,10 @@
-FamilySide, stato dei lavori. Aggiornato 22 dicembre 2026. Sui negozi: 1.1.54.
+FamilySide, stato dei lavori. Aggiornato 26 dicembre 2026. Sui negozi: 1.1.54.
 411 voci in tutto: Fatto 282 · In lavorazione 2 · In coda 78 · C'è ma va rifatta 2 · Aspetta una tua decisione 5 · Al team 4 · Più avanti 38.
 
 NOVITÀ, DALLA PIÙ RECENTE
+26 dicembre
+- Il tasto "Compila automaticamente dal volantino" legge meglio, nell'app e nel pannello, senza aggiornare niente: riconosce i prezzi anche quando sul volantino ce n'è più di uno, e riporta nella descrizione gli orari dei diversi gruppi e i contatti per prenotare. (voce 411) [Giacomo]
+
 22 dicembre
 - Nel pannello vedi quante volte è stata aperta ogni scheda: nelle pagine Attività, Eventi e Regali c'è la colonna "Aperture", che conta dal 5 novembre e si ordina con un clic. La trovi anche nei file di "Esporta". Ho cominciato la prossima versione dell'app, con il link che apre direttamente la scheda e l'avviso quando c'è una versione nuova. (voce 383, voce 313, voce 404) [Giacomo]
 
@@ -787,7 +790,7 @@ ISCRIZIONE DELLE ATTIVITÀ
 393. Foto che restano sul server dopo una creazione di evento fallita [In coda, Giacomo] Trovato da noi il 13 novembre, controllando la voce 296. Se la creazione di un evento dal pannello non va a buon fine, per esempio perché l'attività scelta nel frattempo non esiste più, la foto caricata resta sul server senza nessun evento che la usi. Non si vede nel pannello né nell'app; si corregge sul server.
 396. Eventi proposti dalle famiglie [In coda, Giacomo] Dal tuo messaggio del 14 novembre. Una famiglia potrà proporre un evento dall'app, come oggi suggerisce un luogo. Hai deciso il 14 novembre: l'evento resta in attesa finché non lo approvi dal pannello; i campi obbligatori sono gli stessi degli eventi delle attività (nome, categoria, luogo, descrizione, data con ora oppure "su richiesta"); la famiglia può collegarlo a un luogo già presente, e in quel caso il gestore del luogo riceve un'email che lo avvisa e gli permette di contestare l'evento. È una funzione nuova, fra le voci del pacchetto: la mettiamo in ordine con le altre quando ne parliamo. Il 20 novembre l'hai messa fra le voci da fare presto, dopo la 212.
 406. Locandina caricata sull'evento o sull'attività, scaricabile dalle famiglie [In coda, Giacomo] Dalla tua email del 20 novembre, a priorità alta, fra le funzioni del Premium. L'attività carica la locandina sull'evento o sulla scheda, la locandina resta lì e le famiglie possono aprirla e scaricarla. Server, pannello e app: esce con una versione dell'app.
-411. La lettura del volantino: compilare il modulo con meno errori [Aspetta una tua decisione, Jessica] Dalla tua email del 20 novembre: si può migliorare il modo in cui l'AI compila il modulo dal volantino? Sì: si possono provare un modello più recente e istruzioni più precise. Per capire dove sbaglia oggi mi servono due o tre volantini letti male, con cosa ha sbagliato. Il 10 dicembre: me li mandi più avanti, non è prioritaria.
+411. La lettura del volantino: compilare il modulo con meno errori [Aspetta una tua decisione, Jessica] Dalla tua email del 20 novembre: si può migliorare il modo in cui l'AI compila il modulo dal volantino? Sì: si possono provare un modello più recente e istruzioni più precise. Il 26 dicembre ho fatto questo primo passo: il modello è più recente e le istruzioni sono più precise. Nella prova su 25 volantini di eventi, titolo, data, ora, luogo e prezzo sono usciti tutti giusti. Per migliorarla ancora mi servono due o tre volantini letti male, con cosa ha sbagliato: me li mandi più avanti, non è prioritaria.
 
 PERIODO DI PROVA
 (Fatto 2 · Aspetta una tua decisione 3 · Più avanti 1)
